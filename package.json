@@ -8,15 +8,15 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/SiRan-Dev/Aurora-Weather.git"
+    "url": "git+https://github.com/Anira-Dev/Aurora-Weather.git"
   },
   "keywords": [],
   "license": "MIT",
   "type": "commonjs",
   "bugs": {
-    "url": "https://github.com/SiRan-Dev/Aurora-Weather/issues"
+    "url": "https://github.com/Anira-Dev/Aurora-Weather/issues"
   },
-  "homepage": "https://github.com/SiRan-Dev/Aurora-Weather#readme",
+  "homepage": "https://github.com/Anira-Dev/Aurora-Weather#readme",
   "devDependencies": {
     "sharp": "^0.34.5"
   }

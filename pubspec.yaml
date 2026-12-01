@@ -45,7 +45,7 @@ flutter:
 
 msix_config:
   display_name: 极光天气
-  publisher_display_name: Siran-Dev
+  publisher_display_name: Anira-Dev
   identity_name: com.sirandev.auroraweather
   logo_path: assets/icons/app_icon.png
   architecture: x64
